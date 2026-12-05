@@ -1,0 +1,9 @@
+City,State,Latitude,Longitude,Population,Total_Sales,Existing_Stores,Sales_Per_Store,Sales_Per_Person
+Phoenix,AZ,33.45,-112.07,1650000,232826000,0,,141.11
+Austin,TX,30.27,-97.74,980000,116373000,0,,118.75
+Charlotte,NC,35.23,-80.84,900000,97005000,0,,107.78
+Nashville,TN,36.16,-86.78,690000,95339000,0,,138.17
+Oklahoma City,OK,35.47,-97.52,690000,52401000,0,,75.94
+Raleigh,NC,35.78,-78.64,470000,38011000,0,,80.87
+Orlando,FL,28.54,-81.38,310000,17317000,0,,55.86
+Salt Lake City,UT,40.76,-111.89,200000,16874000,0,,84.37

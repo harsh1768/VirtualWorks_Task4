@@ -1,0 +1,55 @@
+First 5 rows:
+          City State  Latitude  ...  Population  Total_Sales  Existing_Stores
+0     New York    NY     40.71  ...     8300000    493850000               12
+1  Los Angeles    CA     34.05  ...     3900000    296605000                6
+2      Chicago    IL     41.88  ...     2700000    162479000                5
+3      Houston    TX     29.76  ...     2300000    132169000                3
+4      Phoenix    AZ     33.45  ...     1650000    232826000                0
+
+[5 rows x 7 columns]
+
+Missing values:
+City               0
+State              0
+Latitude           0
+Longitude          0
+Population         0
+Total_Sales        0
+Existing_Stores    0
+dtype: int64
+
+Cities analysed      : 40
+Total sales          : $3,245,892,000
+Existing stores      : 69
+Cities with no store : 8
+
+Top 10 cities by sales:
+        City State  Total_Sales  Existing_Stores
+    New York    NY    493850000               12
+ Los Angeles    CA    296605000                6
+     Phoenix    AZ    232826000                0
+     Chicago    IL    162479000                5
+     Houston    TX    132169000                3
+Philadelphia    PA    118987000                3
+      Austin    TX    116373000                0
+ San Antonio    TX    109348000                3
+      Dallas    TX    107356000                3
+   Charlotte    NC     97005000                0
+
+High demand, no store (opportunity cities):
+          City State  Total_Sales  Population
+       Phoenix    AZ    232826000     1650000
+        Austin    TX    116373000      980000
+     Charlotte    NC     97005000      900000
+     Nashville    TN     95339000      690000
+ Oklahoma City    OK     52401000      690000
+       Raleigh    NC     38011000      470000
+       Orlando    FL     17317000      310000
+Salt Lake City    UT     16874000      200000
+
+===== RECOMMENDED 3 NEW STORE LOCATIONS =====
+1. Phoenix, AZ - sales $232,826,000, population 1,650,000, 0 stores
+2. Austin, TX - sales $116,373,000, population 980,000, 0 stores
+3. Charlotte, NC - sales $97,005,000, population 900,000, 0 stores
+
+Analysis completed. Open sales_map.html in your browser to see the interactive map.
